@@ -1,7 +1,7 @@
 Name:           hyprtoolkit
 Version:        0.5.4
 Release:        %autorelease
-# Rebuilt: 2026-05-04
+# Rebuilt: 2026-06-10
 Summary:        Modern C++ Wayland-native GUI toolkit
 
 License:        BSD-3-Clause
