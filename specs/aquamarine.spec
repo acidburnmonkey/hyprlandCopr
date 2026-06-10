@@ -1,7 +1,7 @@
 Name:           aquamarine
 Version:        0.12.0
 Release:        %autorelease
-# Rebuilt: 2026-05-04
+# Rebuilt: 2026-06-10
 Summary:        A very light linux rendering backend library
 
 License:        BSD-3-Clause
