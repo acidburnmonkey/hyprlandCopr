@@ -1,7 +1,7 @@
 Name:           hyprlang
 Version:        0.6.8
 Release:        %autorelease
-# Rebuilt: 2026-05-04
+# Rebuilt: 2026-06-10
 Summary:        The official implementation library for the Hypr config language
 
 License:        LGPL-3.0-only
