@@ -1,7 +1,7 @@
 Name:           hyprutils
 Version:        0.13.1
 Release:        %autorelease
-# Rebuilt: 2026-05-04
+# Rebuilt: 2026-06-10
 Summary:        Hyprland utilities library used across the ecosystem
 
 License:        BSD-3-Clause
