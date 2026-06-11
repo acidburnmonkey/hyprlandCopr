@@ -1,3 +1,7 @@
+# Archiving
+
+The official package is now at https://copr.fedorainfracloud.org/coprs/lionheartp/Hyprland
+
 # About
 
 This is a staging repository for keeping Hypland and its packages updated on fedora through [This copr](https://copr.fedorainfracloud.org/coprs/acidburnmonkey/hyprland/packages/).
